@@ -10,7 +10,7 @@
 
 **A modern, animated, and fully responsive personal portfolio to showcase my skills, projects, and experience.**
 
-[🌐 Live Demo](#-live-demo) · [📸 Screenshots](#-screenshots) · [⚡ Quick Start](#-getting-started) · [📬 Contact](#-author)
+[🌐 Live Demo](#-live-demo) · [⚡ Quick Start](#-getting-started) · [📬 Contact](#-author)
 
 </div>
 
@@ -149,23 +149,6 @@ Open [http://localhost:8080](http://localhost:8080) in your browser. The page ho
 
 ---
 
-## 🚀 Deployment Guide (Vercel)
-
-The fastest way to deploy this portfolio:
-
-1. **Push** this repo to GitHub *(already done ✅)*
-2. Go to [vercel.com](https://vercel.com) → **New Project**
-3. **Import** your `yagnesh-portfolio` GitHub repository
-4. Set the **Framework Preset** to `Vite`
-5. Leave **Build Command** as `npm run build` and **Output Directory** as `dist`
-6. Click **Deploy** 🚀
-
-Your site will be live in under 60 seconds with a free `.vercel.app` domain!
-
-> 💡 Every push to `main` automatically triggers a new deployment.
-
----
-
 ## 🎨 Customization Guide
 
 All personal content is centralized for easy editing:
@@ -212,7 +195,7 @@ All personal content is centralized for easy editing:
 
 | Platform | Link |
 |---|---|
-| 📧 Email | `your-email@gmail.com` |
+| 📧 Email | yagneshyallapu@gmail.com |
 | 💼 LinkedIn | [linkedin.com/in/yagneshj4](https://linkedin.com/in/yagneshj4) |
 | 🐙 GitHub | [github.com/yagneshj4](https://github.com/yagneshj4) |
 | 🌐 Portfolio | [yagnesh-portfolio.vercel.app](https://yagnesh-portfolio.vercel.app) |
