@@ -2,7 +2,6 @@
 
 <div align="center">
 
-![Portfolio Banner](https://img.shields.io/badge/Portfolio-Live-brightgreen?style=for-the-badge&logo=vercel)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite)
@@ -19,19 +18,7 @@
 
 ## 🌐 Live Demo
 
-> 🔗 **[yagnesh-portfolio.vercel.app](https://yagnesh-portfolio.vercel.app)** ← *(update with your actual URL)*
-
----
-
-## 📸 Screenshots
-
-> Add your screenshots here after deployment!
-
-| Home / Hero | Projects | Skills |
-|---|---|---|
-| ![Home](screenshots/home.png) | ![Projects](screenshots/projects.png) | ![Skills](screenshots/skills.png) |
-
-> 📝 *Place your screenshots in a `/screenshots` folder at the root of this repo.*
+> 🔗 **[yagnesh-portfolio.vercel.app](https://yagneshportfolio.vercel.app)**
 
 ---
 
