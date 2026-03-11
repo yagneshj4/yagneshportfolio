@@ -86,8 +86,8 @@ const ContactSection = () => {
             <div className="flex flex-wrap gap-2">
               {[
                 { label: "GitHub", url: "https://github.com/yagneshj4" },
-                { label: "LinkedIn", url: "https://github.com/yagneshj4" },
-                { label: "LeetCode", url: "https://www.linkedin.com/in/yagnesh-yallapu-760b98336/" },
+                { label: "LinkedIn", url: "https://www.linkedin.com/in/yagnesh-yallapu-760b98336/" },
+                { label: "LeetCode", url: "https://leetcode.com/u/20F3L0u8Bg/" },
               ].map((social) => (
                 <a
                   key={social.label}
