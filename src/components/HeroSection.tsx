@@ -202,8 +202,8 @@ const HeroSection = () => {
             >
               {[
                 { icon: Github, href: "https://github.com/yagneshj4", label: "GitHub" },
-                { icon: Linkedin, href: "https://github.com/yagneshj4", label: "LinkedIn" },
-                { icon: Code2, href: "https://www.linkedin.com/in/yagnesh-yallapu-760b98336/", label: "LeetCode" },
+                { icon: Linkedin, href: "https://www.linkedin.com/in/yagnesh-yallapu-760b98336/", label: "LinkedIn" },
+                { icon: Code2, href: "https://leetcode.com/u/20F3L0u8Bg/", label: "LeetCode" },
               ].map(({ icon: Icon, href, label }) => (
                 <a
                   key={label}
